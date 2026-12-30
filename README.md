@@ -1,6 +1,6 @@
 # Raggen7 Mediainfo
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Mediainfo/releases/latest)** · v1.4.0
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Mediainfo/releases/latest)** · v1.4.1
 
 ![Raggen7 Mediainfo, screenshot 1](bilder/rutenett.webp)
 
@@ -73,4 +73,4 @@ Bugs or questions: raggen7@live.no
 
 Antall frames, oppløsning, lyd og forskjeller mellom filene – rett fra høyreklikk. / Frame count, resolution, audio and the differences between files – from a right-click.
 
-#Photos #Bilder #Video #Windows #Raggen7
+#Photos #Bilder #Video #Windows #Raggen7 #Mediainfo #Fileinfo #tags
