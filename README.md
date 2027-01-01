@@ -1,6 +1,6 @@
 # Raggen7 Mediainfo
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Mediainfo/releases/latest)** · v1.4.1
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Mediainfo/releases/latest)** · v1.5.0
 
 ![Raggen7 Mediainfo, screenshot 1](bilder/rutenett.webp)
 
@@ -17,6 +17,7 @@ Se hva en video, lydfil eller et bilde faktisk inneholder. Antall frames står �
 - Sammenligning side om side med ulikhetene markert, eller bare forskjellene
 - Varsler om ujevn bildefrekvens og om lyd og bilde har ulik lengde
 - Kontroll som spiller gjennom hele filen og avslører ødelagte filer
+- Teller dobble frames og viser bilder per sekund uten dem
 - Filstørrelse, datoer og stikkord. Kopier alt med ett trykk
 - «Vis medieinfo» i høyreklikkmenyen i Utforsker. Norsk og engelsk
 
@@ -51,6 +52,7 @@ See what a video, audio file or picture actually contains. The frame count is sh
 - Side-by-side comparison with differences highlighted, or the differences only
 - Warnings for uneven frame rate and for audio and video of different length
 - A check that plays through the whole file and reveals damaged files
+- Counts duplicate frames and shows the frame rate without them
 - File size, dates and keywords. Copy everything with one click
 - A right-click entry in File Explorer. English and Norwegian
 
